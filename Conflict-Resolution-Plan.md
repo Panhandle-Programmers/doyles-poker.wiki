@@ -1,4 +1,4 @@
-# Panhandle Programmers: Communication Plan.
+# Panhandle Programmers: Conflict Resolution Plan.
 
 1. Since most of our work will be done in Remo, we can easily speak up should an issue come up. If, for some reason that is not an option, we have created a Slack group for our project. We can easily send a message letting everyone know that we ought to have a meeting. 
 
