@@ -1,3 +1,3 @@
-Brandon Jensen
-Ryan Potts
-Demarquies Jolley
+- Brandon Jensen
+- Ryan Potts
+- Demarquies Jolley
